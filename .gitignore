@@ -15,3 +15,6 @@ __pycache__/
 
 # Lokale Claude-Hinweise (enthalten die echte Adresse)
 CLAUDE.md
+
+# Lokale mise-Konfiguration (Zugangsdaten)
+mise.local.toml
