@@ -1,0 +1,17 @@
+# Claude Code (lokale Einstellungen)
+.claude/
+
+# Erzeugte bzw. heruntergeladene Kalenderdateien
+*.ics
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / OS
+*.swp
+*~
+.DS_Store
+
+# Lokale Claude-Hinweise (enthalten die echte Adresse)
+CLAUDE.md
